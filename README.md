@@ -93,8 +93,8 @@ flowchart TD
     Ckpt --> SemCheck
     DistCheck --> Gate
     SemCheck --> Gate
-    Gate -->|"Yes"| Good
-    Gate -->|"No"| NotGood
+    Gate -->|Yes| Good
+    Gate -->|No| NotGood
 
     style Training fill:#f0fdfa,stroke:#0d9488,stroke-width:2px,color:#134e4a
     style Inference fill:#f8fafc,stroke:#0f172a,stroke-width:2px,color:#0f172a
